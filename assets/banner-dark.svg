@@ -49,8 +49,7 @@
   <circle cx="1122" cy="128" r="3" fill="#7DD3FC" opacity="0.8"/>
 
   <!-- words -->
-  <text x="72" y="96" class="mono" font-size="18" fill="#6B7A90" letter-spacing="1.5">~/al-baha · saudi arabia</text>
-  <text x="68" y="196" class="sans" font-size="92" font-weight="700" fill="#E9EEF5" letter-spacing="-2">Abdullah</text>
-  <text x="72" y="244" class="sans" font-size="27" fill="#A9B4C4">Computer Science student · AI engineering, in progress</text>
-  <text x="72" y="300" class="mono" font-size="19" fill="#F5A524">$ nova --learning-in-public<tspan class="cursor" fill="#F5A524"> ▍</tspan></text>
+  <text x="68" y="166" class="sans" font-size="92" font-weight="700" fill="#E9EEF5" letter-spacing="-2">Abdullah</text>
+  <text x="72" y="214" class="sans" font-size="27" fill="#A9B4C4">Computer Science student · AI engineering, in progress</text>
+  <text x="72" y="270" class="mono" font-size="19" fill="#F5A524">$ nova --learning-in-public<tspan class="cursor" fill="#F5A524"> ▍</tspan></text>
 </svg>

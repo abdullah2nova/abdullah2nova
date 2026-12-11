@@ -133,20 +133,19 @@ Things Phishing Guard taught me recently. Every one links to the commit where I 
   <tr><td><b>Exploring</b></td><td>Security engineering: auth, database-level isolation, threat thinking</td></tr>
   <tr><td><b>Later</b></td><td>Data engineering, once I've earned the right to more pipelines</td></tr>
 </table>
-<!-- Add rows as they become true, e.g.:
+<!-- PLACEHOLDER: more "Now" rows, added only when they are true, e.g.:
   <tr><td><b>Next project</b></td><td>...</td></tr>
   <tr><td><b>Reading</b></td><td>...</td></tr>
 -->
 
 ## Toolbox
 
-Sorted by how honestly I can say I use them, not by how good they'd look on a list.
+Grouped by how I've actually used them. These are honest labels, not skill levels.
 
 <table>
   <tr><td><b>Working with</b></td><td>Python · Flask · SQLAlchemy · PostgreSQL · Alembic · pytest · Git</td></tr>
-  <tr><td><b>Learning</b></td><td>TypeScript · React · Vite · Vitest · Docker Compose</td></tr>
-  <tr><td><b>Exploring</b></td><td>LLM integration (Anthropic API) · application security · database security</td></tr>
-  <tr><td><b>Interested in</b></td><td>AI engineering · cybersecurity engineering · data engineering</td></tr>
+  <tr><td><b>Building with</b></td><td>TypeScript · React · Vite · Vitest</td></tr>
+  <tr><td><b>Exploring</b></td><td>Docker Compose</td></tr>
 </table>
 
 <details>
@@ -173,26 +172,28 @@ and writing down the journey as it happens instead of pretending it was a straig
 A nova is a star that suddenly gets brighter. I'm not claiming the brightness yet. I'm working on the *suddenly*,
 one commit at a time.
 
-<!-- NOVA links go here once they're public, e.g.:
-<a href="https://...">NOVA on ...</a>
--->
+<!-- PLACEHOLDER: NOVA accounts (Substack, TikTok, Instagram).
+     Add each one only with its exact public URL. -->
 
 ## Along the way
 
-- **Oracle Ambassador** (former)
-- **Hult Prize Ambassador** (former), with a Hult Prize certificate of achievement
+- Former Oracle Ambassador
+- Former Hult Prize Ambassador
 
-<!-- Add a link to the certificate here if there's a public one. -->
+<!-- PLACEHOLDER: Hult Prize certificate. Add a line here once there is a confirmed public URL. -->
 
 ## Beyond code
 
 I learn best by building something slightly too big for me and then catching up to it. Phishing Guard started as a
 portfolio project and kept asking better questions than I'd planned for, so I kept answering them.
 
-<!-- Room for the non-code parts: what you read, what you do offline, what you're curious about lately. -->
+<!-- PLACEHOLDER: the non-code parts: what you read, what you do offline, what you're curious about lately. -->
 
 If you're working on AI, security, or anything where *"it works"* isn't enough, I'd like to hear about it.
-<!-- Contact links (LinkedIn, email, NOVA) go here once you choose which ones to make public. -->
+<!-- PLACEHOLDER: contact links. Add each one only with its exact public URL or address.
+     LinkedIn:
+     Public email:
+-->
 
 <br>
 

@@ -29,12 +29,6 @@ $ status
 Learning, building, and asking better questions.
 ```
 
-I'm Abdullah. I study Computer Science, I want to become an AI engineer, and right now I'm learning
-what it takes to build software you can actually **trust**, not just software that runs.
-
-I like knowing *why* a thing works before I celebrate *that* it works. That habit costs me time
-up front and saves me from a lot of confident mistakes later. Mostly.
-
 <img src="assets/divider.svg" width="100%" alt="">
 
 ## Now building

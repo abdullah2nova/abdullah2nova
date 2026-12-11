@@ -20,18 +20,13 @@
 
 ```console
 $ whoami
-abdullah
-second-year cs student · university of al-baha, saudi arabia
+Abdullah
 
-$ cat direction.txt
-ai engineering     the long game
-security           the thing I keep ending up in, on purpose now
-data engineering   on the list, waiting patiently
+$ current_focus
+Computer Science · AI Engineering
 
-$ git status
-On branch learning
-Your branch is ahead of 'yesterday' by a few commits.
-Working tree mostly clean.
+$ status
+Learning, building, and asking better questions.
 ```
 
 I'm Abdullah. I study Computer Science, I want to become an AI engineer, and right now I'm learning
@@ -112,15 +107,20 @@ with no memory of any of this.
 
 ## Lessons, with receipts
 
-Things Phishing Guard taught me recently. Every one links to the commit where I learned it.
+Things Phishing Guard taught me recently.
 
-| What happened | Receipt |
-| --- | --- |
-| The tool that tests my code had a security advisory. Upgraded pytest, then audited all 41 Python packages and the npm tree while I was at it. | [`22ee648`](https://github.com/abdullah2nova/phishing-detector/commit/22ee648f7b94b610ca56bcb8ae2137a8b53e6caf) |
-| Production would happily start with the placeholder secret from `.env.example`. A default that's fine in development is a vulnerability with good manners. It now refuses to start. | [`4a7d69b`](https://github.com/abdullah2nova/phishing-detector/commit/4a7d69b7cdb5ebac4874eb36340905d8f2e6d3ef) |
-| Database credentials could have travelled in plaintext in production. Fixed, and the error messages never echo the credentials back. | [`e74dca1`](https://github.com/abdullah2nova/phishing-detector/commit/e74dca1a86ea55f9002e0ad0a2135e7a3956c4f4) |
-| A weakened security rule could hide in a migration that only runs on *downgrade*, where no test was looking. Now one walks the migration backwards on purpose. | [`9c6fde8`](https://github.com/abdullah2nova/phishing-detector/commit/9c6fde891d43a1962e8d7bc358c80321a266c638) |
-| Security has a price, so I measured it instead of guessing: signed identity adds about 1.3 to 1.9 ms per history request. | [`966facf`](https://github.com/abdullah2nova/phishing-detector/commit/966facf32eb754d5099dc8341fe9a68f7ee8439a) |
+- **The tool that tests my code had a security advisory.** Upgraded pytest, then audited all 41 Python packages
+  and the npm tree while I was at it.
+- **Production would happily start with the placeholder secret from `.env.example`.** A default that's fine in
+  development is a vulnerability with good manners. It now refuses to start.
+- **Database credentials could have travelled in plaintext in production.** Fixed, and the error messages never
+  echo the credentials back.
+- **A weakened security rule could hide in a migration that only runs on *downgrade*,** where no test was looking.
+  Now one walks the migration backwards on purpose.
+- **Security has a price, so I measured it instead of guessing:** signed identity adds about 1.3 to 1.9 ms per
+  history request.
+
+The receipts are in the [commit history](https://github.com/abdullah2nova/phishing-detector/commits/development).
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -169,8 +169,7 @@ relationship w/ bugs  ongoing; mostly mutual respect
 **NOVA by Abdullah** is the name I'm building and learning under: Computer Science, programming, AI engineering,
 and writing down the journey as it happens instead of pretending it was a straight line.
 
-A nova is a star that suddenly gets brighter. I'm not claiming the brightness yet. I'm working on the *suddenly*,
-one commit at a time.
+A nova is a star that suddenly gets brighter. I’m still working on the ‘suddenly’.
 
 <!-- PLACEHOLDER: NOVA accounts (Substack, TikTok, Instagram).
      Add each one only with its exact public URL. -->

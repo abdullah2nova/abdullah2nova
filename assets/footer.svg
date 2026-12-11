@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 112" width="720" height="112" role="img" aria-labelledby="t">
+  <title id="t">NOVA by Abdullah: built with curiosity, tested with suspicion.</title>
+  <style>
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+  </style>
+  <path fill="#E8891A" d="M360 8c1.8 11 5.2 14.4 16 16c-10.8 1.6-14.2 5-16 16c-1.8-11-5.2-14.4-16-16c10.8-1.6 14.2-5 16-16z"/>
+  <text x="360" y="74" text-anchor="middle" class="mono" font-size="21" fill="#8B949E" letter-spacing="0.5">built with curiosity · tested with suspicion</text>
+  <text x="360" y="102" text-anchor="middle" class="mono" font-size="14" fill="#8B949E" opacity="0.8" letter-spacing="3">NOVA BY ABDULLAH</text>
+</svg>

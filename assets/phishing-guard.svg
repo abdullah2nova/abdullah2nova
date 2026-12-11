@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-labelledby="t d">
+  <title id="t">Phishing Guard architecture</title>
+  <desc id="d">A message or URL goes through four analysis layers: keyword signals, URL intelligence, social-engineering patterns and an optional AI reading. The result is a score with its reasons, shown in a React and TypeScript analyst console. Underneath: a Flask API, PostgreSQL row-level security, HMAC-signed database identity, and Argon2id passwords, server-side sessions and an audit log.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#141B26" stroke-width="1"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#5B6B82"/>
+    </marker>
+    <style>
+      .sans{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+      .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+      .box{fill:#111824;stroke:#2A3445}
+      .lbl{font-size:19px;fill:#D5DDE8}
+      .sub{font-size:15px;fill:#7D8BA0}
+      .chip{fill:#0E141E;stroke:#2A3445}
+      .chipt{font-size:16px;fill:#A9B4C4}
+      .flow{stroke:#5B6B82;stroke-width:2;fill:none}
+      .pulse{animation:p 3.2s ease-in-out infinite}
+      @keyframes p{0%,100%{opacity:.35}50%{opacity:1}}
+      @media (prefers-reduced-motion:reduce){.pulse{animation:none;opacity:1}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="560" rx="18" fill="#0A0E14"/>
+  <rect width="1200" height="560" rx="18" fill="url(#grid)" opacity="0.7"/>
+  <rect x="0.5" y="0.5" width="1199" height="559" rx="17.5" fill="none" stroke="#1E2633"/>
+
+  <!-- header -->
+  <text x="48" y="62" class="mono" font-size="16" fill="#F5A524" letter-spacing="1.5">FEATURED · PHISHING-GUARD</text>
+  <text x="48" y="108" class="sans" font-size="38" font-weight="700" fill="#E9EEF5">Phishing Guard</text>
+  <text x="48" y="142" class="sans" font-size="20" fill="#8E9BB0">Explainable phishing detection: every score comes with its reasons.</text>
+
+  <!-- input -->
+  <rect x="48" y="232" width="180" height="108" rx="12" class="box"/>
+  <text x="138" y="278" text-anchor="middle" class="sans lbl">Message</text>
+  <text x="138" y="306" text-anchor="middle" class="sans sub">or URL</text>
+  <path d="M228 286H282" class="flow" marker-end="url(#arr)"/>
+
+  <!-- layers -->
+  <text x="292" y="184" class="mono" font-size="14" fill="#5B6B82" letter-spacing="1">ANALYSIS LAYERS</text>
+  <rect x="292" y="196" width="340" height="44" rx="9" class="box"/>
+  <text x="312" y="225" class="sans lbl">Keyword signals</text>
+  <rect x="292" y="248" width="340" height="44" rx="9" class="box"/>
+  <text x="312" y="277" class="sans lbl">URL intelligence</text>
+  <text x="612" y="277" text-anchor="end" class="mono sub">punycode · typos</text>
+  <rect x="292" y="300" width="340" height="44" rx="9" class="box"/>
+  <text x="312" y="329" class="sans lbl">Social-engineering patterns</text>
+  <rect x="292" y="352" width="340" height="44" rx="9" fill="#0E141E" stroke="#3A4558" stroke-dasharray="5 5"/>
+  <text x="312" y="381" class="sans lbl" fill="#AEB9C9">AI reading</text>
+  <text x="612" y="381" text-anchor="end" class="mono sub">optional</text>
+  <path d="M632 286H686" class="flow" marker-end="url(#arr)"/>
+
+  <!-- verdict -->
+  <rect x="696" y="222" width="224" height="128" rx="12" fill="#17130A" stroke="#6B4A12"/>
+  <text x="716" y="256" class="mono" font-size="14" fill="#B98323" letter-spacing="1">VERDICT</text>
+  <text x="716" y="290" class="sans" font-size="22" font-weight="600" fill="#F5D38A">score</text>
+  <text x="782" y="290" class="sans" font-size="22" fill="#C9A35A">+</text>
+  <text x="806" y="290" class="sans" font-size="22" font-weight="600" fill="#F5D38A">reasons</text>
+  <text x="716" y="324" class="sans sub" fill="#A28555">low · medium · high</text>
+  <circle cx="896" cy="248" r="6" fill="#F5A524" class="pulse"/>
+  <path d="M920 286H974" class="flow" marker-end="url(#arr)"/>
+
+  <!-- console -->
+  <rect x="984" y="232" width="168" height="108" rx="12" class="box"/>
+  <text x="1068" y="274" text-anchor="middle" class="sans lbl">Analyst</text>
+  <text x="1068" y="298" text-anchor="middle" class="sans lbl">console</text>
+  <text x="1068" y="324" text-anchor="middle" class="mono sub">React · TS</text>
+
+  <!-- trust floor -->
+  <line x1="48" y1="432" x2="1152" y2="432" stroke="#1E2633"/>
+  <text x="48" y="466" class="mono" font-size="14" fill="#5B6B82" letter-spacing="1">UNDERNEATH: THE PART THAT TOOK LONGEST</text>
+  <rect x="48" y="484" width="118" height="40" rx="20" class="chip"/>
+  <text x="107" y="510" text-anchor="middle" class="sans chipt">Flask API</text>
+  <rect x="180" y="484" width="292" height="40" rx="20" class="chip"/>
+  <text x="326" y="510" text-anchor="middle" class="sans chipt">PostgreSQL row-level security</text>
+  <rect x="486" y="484" width="256" height="40" rx="20" class="chip"/>
+  <text x="614" y="510" text-anchor="middle" class="sans chipt">HMAC-signed DB identity</text>
+  <rect x="756" y="484" width="396" height="40" rx="20" class="chip"/>
+  <text x="954" y="510" text-anchor="middle" class="sans chipt">Argon2id · server-side sessions · audit log</text>
+</svg>
